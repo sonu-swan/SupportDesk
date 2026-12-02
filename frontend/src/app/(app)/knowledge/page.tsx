@@ -1,14 +1,6 @@
 "use client";
 import clsx from "clsx";
-import {
-  AlertCircle,
-  BookOpen,
-  CheckCircle2,
-  FileText,
-  Search,
-  Trash2,
-  Upload,
-} from "lucide-react";
+import { AlertCircle, BookOpen, CheckCircle2, FileText, Search, Trash2, Upload } from "lucide-react";
 import { useRef, useState } from "react";
 import {
   Badge,

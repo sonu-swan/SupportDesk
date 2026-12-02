@@ -1,16 +1,6 @@
 "use client";
 import clsx from "clsx";
-import {
-  ArrowLeft,
-  BookOpen,
-  CheckCircle2,
-  Lock,
-  RefreshCw,
-  Send,
-  Bot,
-  Trash2,
-  Wand2,
-} from "lucide-react";
+import { ArrowLeft, BookOpen, CheckCircle2, Lock, RefreshCw, Send, Bot, Trash2, Wand2 } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useState } from "react";
@@ -176,7 +166,7 @@ export default function TicketPage() {
       </div>
       {ai.draft_status === "ready" && ai.draft ? (
         <>
-            <p className="max-h-48 overflow-y-auto whitespace-pre-wrap rounded-md bg-slate-50 p-3 text-sm leading-relaxed text-slate-700">
+          <p className="max-h-48 overflow-y-auto whitespace-pre-wrap rounded-md bg-slate-50 p-3 text-sm leading-relaxed text-slate-700">
             {ai.draft}
           </p>
           <div className="mt-2 flex flex-wrap gap-1.5">
